@@ -48,6 +48,8 @@ def check():
         errors.append("Skill name must match its directory.")
     elif not isinstance(meta.get("description"), str) or not meta["description"].strip():
         errors.append("Missing skill description.")
+    elif len(meta["description"]) > 200:
+        errors.append(f"Skill description exceeds 200 characters ({len(meta['description'])}).")
 
     bundled = SKILL / "LICENSE"
     if not bundled.is_file() or bundled.read_bytes() != (ROOT / "LICENSE").read_bytes():

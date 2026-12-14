@@ -13,4 +13,4 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m pip install -r requirements-lint.txt
-      - run: python scripts/check.py
+      - run: python scripts/package.py

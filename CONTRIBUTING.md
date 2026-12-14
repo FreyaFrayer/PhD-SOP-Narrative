@@ -19,9 +19,19 @@ Use Python 3.9+ in a virtual environment, from the repository root.
 
 ```sh
 python3 -m pip install -r requirements-lint.txt
-python3 scripts/check.py
+python3 scripts/package.py
 ```
 
 验证脚本检查文档链接和技能结构。写作效果还需通过具体任务检查。例如，给出一段把仿真写成硬件实测的虚构材料，请技能只做审阅，查看它能否指出问题并保留文件原样。
 
 The script checks links and package structure. For a behavior check, ask for a review of a fictional draft that presents a simulation as a hardware trial. Check whether the feedback flags the discrepancy and leaves the draft untouched.
+
+## 发布版本 · Publishing a release
+
+只需维护 `skills/phd-sop-narrative/` 中的源文件。`SKILL.md` 的英文简介最多 200 个字符。上述命令会检查文档和技能，再在 `dist/` 生成可直接上传到 Claude 的 `phd-sop-narrative.zip`。压缩包只包含同名顶层目录下的技能正文、许可和参考笔记。
+
+在 GitHub Releases 中选择包含发布工作流的提交，创建版本标签并点击 **Publish release**。工作流按发布的提交打包并上传附件，然后下载校验。发布预览版也会生成附件，首页按钮始终指向 GitHub 标为 Latest 的正式版。仅推送标签或保存草稿不会触发打包。
+
+Maintain the source in `skills/phd-sop-narrative/`. Keep its description within 200 characters. The command above runs the checks and builds `dist/phd-sop-narrative.zip` with the entry file, license and reference notes under one top-level skill folder.
+
+In GitHub Releases, select a commit containing the release workflow, create a version tag and click **Publish release**. The workflow packages the released commit, uploads the asset and downloads it for verification. Prereleases get their own ZIP. The README buttons track the stable release marked Latest. A tag push or draft alone does not trigger packaging.

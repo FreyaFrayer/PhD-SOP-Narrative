@@ -13,6 +13,10 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-17756F?style=flat-square" alt="CC BY-NC-ND 4.0"></a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/FreyaFrayer/PhD-SOP-Narrative/releases/latest/download/phd-sop-narrative.zip"><img src="assets/download-claude.svg" width="244" height="44" alt="下载最新版 Claude 安装包（ZIP）"></a>
+</p>
+
 **一份中英文写作手册，一个可以单独安装的 AI 技能。** 面向申请研究型博士的同学，从一条 CV 经历出发，梳理研究兴趣的来由，写出英文 Statement of Purpose（SOP），再按学校题目逐段审阅和定制。
 
 [从第一章读起](handbook/01_Evidence/1.1_from-cv-to-sop.md) · [安装技能](#quick-start) · [查看调用示例](skills/README.md) · [提交前自查](handbook/04_Review/4.1_final-review.md)
@@ -85,6 +89,16 @@ PhD-SOP-Narrative/
 <a id="quick-start"></a>
 
 ## 快速开始
+
+### Claude 网页版与桌面版
+
+[下载最新版安装包](https://github.com/FreyaFrayer/PhD-SOP-Narrative/releases/latest/download/phd-sop-narrative.zip)，保留 ZIP 格式。在 [Claude Plugins](https://claude.ai/plugins) 中选择 **Add → Upload plugin** 并上传。如果侧栏显示 Customize，进入 [Skills](https://claude.ai/customize/skills)，选择 **+ → Create skill → Upload a skill**。启用后即可在对话里请 Claude 使用 PhD SOP Narrative。
+
+### Claude Code
+
+解压同一个 ZIP，将整个 `phd-sop-narrative` 文件夹放入 `~/.claude/skills/`，在 Claude Code 中输入 `/phd-sop-narrative`。如果已从 Claude 账号同步，可以直接调用。
+
+### Codex
 
 把下面这句话发给 Codex。
 

@@ -13,6 +13,10 @@ English · [中文](README.md)
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-17756F?style=flat-square" alt="CC BY-NC-ND 4.0"></a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/FreyaFrayer/PhD-SOP-Narrative/releases/latest/download/phd-sop-narrative.zip"><img src="assets/download-claude.svg" width="244" height="44" alt="Download the latest Claude skill (ZIP)"></a>
+</p>
+
 **A bilingual writing handbook and an installable AI skill for research PhD applicants.** Start with a line from your CV, explain how your interests developed, and draft a Statement of Purpose (SOP) that answers a specific program’s questions.
 
 [Start reading](handbook-en/01_Evidence/1.1_from-cv-to-sop.md) · [Install the skill](#quick-start) · [Try a prompt](skills/README.en.md) · [Check your final draft](handbook-en/04_Review/4.1_final-review.md)
@@ -85,6 +89,16 @@ Use the same skill at any of these stages.
 <a id="quick-start"></a>
 
 ## Quick start
+
+### Claude web and desktop
+
+[Download the latest skill ZIP](https://github.com/FreyaFrayer/PhD-SOP-Narrative/releases/latest/download/phd-sop-narrative.zip) and leave it zipped. In [Claude Plugins](https://claude.ai/plugins), select **Add → Upload plugin** and upload the file. If your sidebar shows Customize, go to [Skills](https://claude.ai/customize/skills) and select **+ → Create skill → Upload a skill**. Enable it and ask Claude to use PhD SOP Narrative in a chat.
+
+### Claude Code
+
+Extract the same ZIP and copy the entire `phd-sop-narrative` folder into `~/.claude/skills/`. Invoke it with `/phd-sop-narrative`. If the skill has synced from your Claude account, skip the manual installation.
+
+### Codex
 
 Paste this request into Codex.
 

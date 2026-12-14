@@ -1,11 +1,6 @@
 ---
 name: phd-sop-narrative
-description: >-
-  Outline, draft, review or tailor a research PhD Statement of Purpose (SOP).
-  Trace how the applicant's research interests developed, check claims against
-  the CV, and connect future research to the target program. Use for full
-  statements, individual paragraphs, and Why Program sections. Excludes
-  standalone CV formatting, personal history statements and full proposals.
+description: Outline, draft, review or tailor a research PhD statement of purpose (SOP). Check claims against the CV and connect research experience to future questions and program fit.
 license: CC-BY-NC-ND-4.0
 ---
 
@@ -13,7 +8,9 @@ license: CC-BY-NC-ND-4.0
 
 Help a faculty reader explain what the applicant wants to investigate, which
 decisions led there, and what the applicant needs from doctoral training.
-Assume the reader may work outside the applicant's specialty.
+Assume the reader may work outside the applicant's specialty. Use this skill
+for full statements, individual paragraphs and Why Program sections. Standalone
+CV formatting, personal history statements and full proposals are separate tasks.
 
 ## Start with the request
 

@@ -2,6 +2,12 @@
 
 ## 2026-12-14
 
+### [v1.0.0](https://github.com/FreyaFrayer/PhD-SOP-Narrative/releases/tag/v1.0.0) · Claude ZIP
+
+Codex 和 Claude 现在共用一份技能简介。每次发布版本，GitHub Actions 都会生成并校验 `phd-sop-narrative.zip`，两种语言的首页均可直接下载最新正式版。
+
+Claude and Codex now share one skill description. GitHub Actions builds and verifies `phd-sop-narrative.zip` for each release. Both READMEs link to the latest stable download.
+
 ### 许可更新 · License update
 
 原创内容从自定义许可切换至 [CC BY-NC-ND 4.0](LICENSE)。在遵守署名等条件的前提下，可以原样分享，也可以将其收录在非商业合集中。商业使用和公开分发改编版仍未获授权。

@@ -6,7 +6,9 @@
 
 ## 安装与更新
 
-在 Codex 里发送以下请求。
+**Claude**　[下载最新版 ZIP](https://github.com/FreyaFrayer/PhD-SOP-Narrative/releases/latest/download/phd-sop-narrative.zip)，将文件直接上传到 Claude。Claude Code 用户可以解压后将技能文件夹放入 `~/.claude/skills/`。[查看详细步骤](../README.md#quick-start)
+
+**Codex**　发送以下请求。
 
 ```text
 请用 $skill-installer 安装 https://github.com/FreyaFrayer/PhD-SOP-Narrative/tree/main/skills/phd-sop-narrative

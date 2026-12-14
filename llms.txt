@@ -13,6 +13,8 @@
 
 ## Install
 
+[Claude skill ZIP](https://github.com/FreyaFrayer/PhD-SOP-Narrative/releases/latest/download/phd-sop-narrative.zip) for direct upload to Claude. For Claude Code, extract the folder into `~/.claude/skills/` and invoke `/phd-sop-narrative`.
+
 Use $skill-installer to install https://github.com/FreyaFrayer/PhD-SOP-Narrative/tree/main/skills/phd-sop-narrative
 
 Invoke $phd-sop-narrative for an outline, drafting, a review or program tailoring. Discussion defaults to Chinese and essay prose to English. A review request alone leaves files unchanged.

@@ -1,0 +1,42 @@
+name: Publish Claude skill ZIP
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: skill-zip-${{ github.event.release.id }}
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements-lint.txt
+      - name: Check the skill and build the ZIP
+        run: python scripts/package.py
+      - name: Attach and verify the ZIP for this release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TAG: ${{ github.event.release.tag_name }}
+          RELEASE_ID: ${{ github.event.release.id }}
+        run: |
+          set -euo pipefail
+          asset=phd-sop-narrative.zip
+          names=$(gh api "repos/$GH_REPO/releases/$RELEASE_ID" --jq '.assets[].name')
+          if ! grep -Fxq "$asset" <<< "$names"; then
+            gh release upload "$TAG" "dist/$asset"
+          fi
+          gh release download "$TAG" --pattern "$asset" --dir "$RUNNER_TEMP/verify"
+          cmp "dist/$asset" "$RUNNER_TEMP/verify/$asset"
