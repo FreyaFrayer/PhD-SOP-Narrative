@@ -8,7 +8,8 @@
 - [English](README.en.md)
 - [Usage examples](skills/README.en.md)
 - [Skill instructions](skills/phd-sop-narrative/SKILL.md)
-- [Source credits and permissions](NOTICE.md)
+- [Personal Noncommercial License](LICENSE) prohibits republication of modifications, integration into other products and commercial services.
+- [Third-party credits and permissions](NOTICE.md)
 
 ## Install
 

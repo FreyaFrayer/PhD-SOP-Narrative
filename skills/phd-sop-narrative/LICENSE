@@ -1,0 +1,101 @@
+PhD SOP Narrative 个人非商业使用许可
+PhD SOP Narrative Personal Noncommercial License
+Version 1.0 · 2026-12-14
+
+Copyright © 2026 FreyaFrayer
+https://github.com/FreyaFrayer/PhD-SOP-Narrative
+
+中文
+
+一、适用范围
+
+本许可适用于 PhD SOP Narrative 中由权利人享有著作权并依本许可提供的原创内容，
+包括技能指令、手册、示例、插图、脚本和参考笔记中的原创部分，以下统称“本材料”。
+除明确授予的权利外，权利人保留其他权利。
+
+二、允许的个人使用
+
+个人可为自己的非商业用途免费阅读、下载、复制、安装、运行和私下修改本材料。
+你可以在自己的 Claude、Codex 等工具中安装本技能，包括使用付费账号为自己准备
+申请文书。仅为个人使用而安装或调用本技能，不属于下文所说的产品集成。
+
+你可以分享原仓库链接。本许可不对你的输入材料或你撰写的申请文书主张权利，
+也不要求在申请文书中署名。直接复制到文书中的本材料仍受本许可约束。
+
+三、禁止的行为
+
+以下禁令适用于本材料的全部或受著作权保护的部分。
+
+1. 禁止修改后重新发布。不得将修改、翻译、改编或重新编排后的版本发布、分发
+   或提供给他人。免费发布、注明出处或更换名称均不能免除该限制。
+2. 禁止整合到其他产品。不得将原版或修改版嵌入、捆绑、预装到其他产品中，
+   或作为其他产品的功能提供。此项适用于免费及付费产品，包括应用、插件、
+   技能合集、网站和在线平台。
+3. 禁止用于商业服务或其他商业目的。不得出售本材料，也不得以原版或修改版
+   提供、支持或推广商业服务，包括收费留学咨询、付费文书撰写或润色、付费课程、
+   订阅服务和商业接口。即使客户无法直接接触本材料，该限制仍然适用。
+
+四、独立权利
+
+第三方材料按各自的许可和权利声明处理。本许可不限制第三方许可已授予的权利。
+本许可不影响适用法律规定的例外或限制，也不改变 GitHub 服务条款对公开仓库
+授予的权利，包括按平台功能查看和 Fork 仓库的权利。
+
+English
+
+1. Scope
+
+This license covers the original, copyrightable parts of PhD SOP Narrative
+made available under these terms by their rights holders, including skill
+instructions, handbooks, examples, illustrations, scripts and original
+commentary in the reference notes (the "Materials"). All rights not
+expressly granted are reserved.
+
+2. Permitted personal use
+
+Individuals may read, download, copy, install, run and privately modify
+the Materials free of charge for their own noncommercial purposes.
+You may install the skill in your own tools, including Claude or Codex,
+and use a paid account to prepare your own application. Installing or
+invoking the skill solely for personal use does not constitute product
+integration under section 3.
+
+You may share the original repository link. This license claims no rights
+in your inputs or the application statements you write and requires no
+credit in those statements. Any Materials copied into a statement remain
+subject to this license.
+
+3. Prohibited uses
+
+These restrictions apply to the Materials in whole or in any
+copyright-protected part.
+
+a. No republication of modified versions. You may not publish, distribute
+   or otherwise provide others with modified, translated, adapted or
+   rearranged versions. This applies even if you charge nothing, give
+   credit or change the name.
+b. No integration into other products. You may not embed, bundle or
+   preinstall the original or modified Materials in another product, or
+   offer them as a feature of another product. This covers free and paid
+   products, including apps, plugins, skill collections, websites and
+   online platforms.
+c. No commercial services or other commercial use. You may not use the
+   original or modified Materials for commercial purposes. This includes
+   selling them or using them to provide, support or promote commercial
+   services such as paid admissions consulting, paid essay drafting or
+   editing, paid courses, subscriptions and commercial APIs, even when
+   clients never receive the Materials.
+
+4. Independent rights
+
+Third-party materials remain subject to their own licenses and notices.
+This license does not restrict rights granted under those licenses,
+exceptions or limitations under applicable law, or rights granted under
+GitHub's Terms of Service for public repositories, including viewing and
+forking through GitHub's functionality.
+
+来源与第三方声明 / Sources and third-party notices
+https://github.com/FreyaFrayer/PhD-SOP-Narrative/blob/main/NOTICE.md
+
+GitHub 服务条款 / GitHub Terms of Service
+https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#5-license-grant-to-other-users

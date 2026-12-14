@@ -2,6 +2,8 @@
 
 [English](README.en.md) · [项目首页](../README.md) · [技能指令](phd-sop-narrative/SKILL.md)
 
+[个人非商业使用许可](phd-sop-narrative/LICENSE)允许个人安装、使用和私下修改。禁止修改后重新发布、整合到其他产品或用于商业服务。
+
 ## 安装与更新
 
 在 Codex 里发送以下请求。

@@ -10,6 +10,7 @@ English · [中文](README.md)
   <a href="https://github.com/FreyaFrayer/PhD-SOP-Narrative/stargazers"><img src="https://img.shields.io/github/stars/FreyaFrayer/PhD-SOP-Narrative?style=flat-square&amp;logo=github" alt="GitHub stars"></a>
   <a href="https://github.com/FreyaFrayer/PhD-SOP-Narrative/forks"><img src="https://img.shields.io/github/forks/FreyaFrayer/PhD-SOP-Narrative?style=flat-square&amp;logo=github" alt="GitHub forks"></a>
   <a href="skills/phd-sop-narrative/SKILL.md"><img src="https://img.shields.io/badge/Agent_Skill-phd--sop--narrative-117D78?style=flat-square" alt="Agent Skill"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Personal%20Noncommercial-8C4A29?style=flat-square" alt="Personal Noncommercial License"></a>
 </p>
 
 **A bilingual writing handbook and an installable AI skill for research PhD applicants.** Start with a line from your CV, explain how your interests developed, and draft a Statement of Purpose (SOP) that answers a specific program’s questions.
@@ -115,4 +116,12 @@ Open an [issue](https://github.com/FreyaFrayer/PhD-SOP-Narrative/issues) or see 
 
 ## Use and licensing
 
-See the [source and rights notice](NOTICE.md). MIT CommKit materials carry [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) unless otherwise indicated. Third-party terms apply to their respective materials.
+The original materials carry a [Personal Noncommercial License](LICENSE). You may install, use and privately modify the skill for your own noncommercial purposes, including preparing your own application with a paid Claude or Codex account.
+
+| Use | Permission |
+| --- | --- |
+| Republish a modification, translation or adaptation, even for free with credit | **Prohibited** |
+| Integrate the original or a modified version into another product, including free plugins and skill bundles | **Prohibited** |
+| Use it for commercial services such as paid consulting or essay editing, including behind the scenes | **Prohibited** |
+
+You may share the [repository link](https://github.com/FreyaFrayer/PhD-SOP-Narrative). GitHub’s terms still govern viewing and forking. See the [source notice](NOTICE.md) for third-party terms.

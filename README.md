@@ -10,6 +10,7 @@
   <a href="https://github.com/FreyaFrayer/PhD-SOP-Narrative/stargazers"><img src="https://img.shields.io/github/stars/FreyaFrayer/PhD-SOP-Narrative?style=flat-square&amp;logo=github" alt="GitHub stars"></a>
   <a href="https://github.com/FreyaFrayer/PhD-SOP-Narrative/forks"><img src="https://img.shields.io/github/forks/FreyaFrayer/PhD-SOP-Narrative?style=flat-square&amp;logo=github" alt="GitHub forks"></a>
   <a href="skills/phd-sop-narrative/SKILL.md"><img src="https://img.shields.io/badge/Agent_Skill-phd--sop--narrative-117D78?style=flat-square" alt="Agent Skill"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Personal%20Noncommercial-8C4A29?style=flat-square" alt="Personal Noncommercial License"></a>
 </p>
 
 **一份中英文写作手册，一个可以单独安装的 AI 技能。** 面向申请研究型博士的同学，从一条 CV 经历出发，梳理研究兴趣的来由，写出英文 Statement of Purpose（SOP），再按学校题目逐段审阅和定制。
@@ -114,4 +115,12 @@ $phd-sop-narrative 请读我的 CV 和项目笔记。先用中文给我一个研
 
 ## 使用与许可
 
-[来源说明](NOTICE.md)列明了各项材料的出处和许可。MIT CommKit 的相关内容适用 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)，另有标注的除外。第三方材料的许可仅适用于相应内容。
+本项目的原创内容采用[个人非商业使用许可](LICENSE)。你可以免费安装、使用并私下修改本技能，也可以用自己的付费 Claude 或 Codex 账号准备申请文书。
+
+| 使用场景 | 许可 |
+| --- | --- |
+| 修改、翻译或改编后重新发布，即使免费并注明出处 | **禁止** |
+| 将原版或修改版整合到其他产品，包括免费插件和技能合集 | **禁止** |
+| 用于收费咨询、文书润色等商业服务，包括仅在后台使用 | **禁止** |
+
+欢迎分享[原仓库链接](https://github.com/FreyaFrayer/PhD-SOP-Narrative)。GitHub 服务条款允许的查看和 Fork 权利不受影响。第三方材料的许可见[来源说明](NOTICE.md)。

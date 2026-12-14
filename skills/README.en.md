@@ -2,6 +2,8 @@
 
 [中文](README.md) · [Home](../README.en.md) · [Skill instructions](phd-sop-narrative/SKILL.md)
 
+The [Personal Noncommercial License](phd-sop-narrative/LICENSE) permits personal installation, use and private changes. Republishing modifications, integrating the skill into another product and using it for commercial services are prohibited.
+
 ## Installation and updates
 
 Send this request in Codex.
