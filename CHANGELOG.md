@@ -2,9 +2,11 @@
 
 ## 2026-12-14
 
-- 为原创内容加入[个人非商业使用许可](LICENSE)。单独安装的技能也附有完整许可文本。
+### 许可更新 · License update
 
-The [Personal Noncommercial License](LICENSE) now accompanies both the repository and the standalone skill.
+原创内容从自定义许可切换至 [CC BY-NC-ND 4.0](LICENSE)。在遵守署名等条件的前提下，可以原样分享，也可以将其收录在非商业合集中。商业使用和公开分发改编版仍未获授权。
+
+[CC BY-NC-ND 4.0](LICENSE) replaces the custom license for original materials. Unchanged copies may be shared with attribution in noncommercial collections. The license does not authorize commercial use or public distribution of adaptations.
 
 ### 首次发布 · Initial release
 

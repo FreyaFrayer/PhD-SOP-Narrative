@@ -2,7 +2,7 @@
 
 [中文](README.md) · [Home](../README.en.md) · [Skill instructions](phd-sop-narrative/SKILL.md)
 
-The [Personal Noncommercial License](phd-sop-narrative/LICENSE) permits personal installation, use and private changes. Republishing modifications, integrating the skill into another product and using it for commercial services are prohibited.
+[CC BY-NC-ND 4.0](phd-sop-narrative/LICENSE) allows private adaptation and sharing unchanged copies with appropriate credit for noncommercial purposes. It does not authorize commercial use or public sharing of adaptations. [See the example credit](../README.en.md#use-and-licensing).
 
 ## Installation and updates
 

@@ -6,7 +6,7 @@ description: >-
   the CV, and connect future research to the target program. Use for full
   statements, individual paragraphs, and Why Program sections. Excludes
   standalone CV formatting, personal history statements and full proposals.
-license: Personal noncommercial use only. See LICENSE for terms.
+license: CC-BY-NC-ND-4.0
 ---
 
 # PhD SOP Narrative
@@ -66,3 +66,7 @@ When learning from another application, verify its year and program version.
 Keep later achievements out of the historical account. Analyze the reasoning
 in each passage independently of the admission outcome. Never import another
 person's experience, wording or faculty list into the applicant's statement.
+
+---
+
+[PhD SOP Narrative](https://github.com/FreyaFrayer/PhD-SOP-Narrative) © 2026 FreyaFrayer · [CC BY-NC-ND 4.0](LICENSE) · [Third-party notices](https://github.com/FreyaFrayer/PhD-SOP-Narrative/blob/main/NOTICE.md)

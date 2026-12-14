@@ -52,8 +52,8 @@ def check():
     bundled = SKILL / "LICENSE"
     if not bundled.is_file() or bundled.read_bytes() != (ROOT / "LICENSE").read_bytes():
         errors.append("The standalone skill must carry the repository license.")
-    if isinstance(meta, dict) and "LICENSE" not in str(meta.get("license", "")):
-        errors.append("Skill metadata must point to the bundled LICENSE.")
+    if isinstance(meta, dict) and meta.get("license") != "CC-BY-NC-ND-4.0":
+        errors.append("Check the SPDX license identifier in SKILL.md.")
 
     interface = yaml.safe_load((SKILL / "agents/openai.yaml").read_text(encoding="utf-8"))
     if interface.get("interface", {}).get("display_name") != "PhD SOP Narrative":

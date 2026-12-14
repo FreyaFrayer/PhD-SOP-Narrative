@@ -10,7 +10,7 @@ English · [中文](README.md)
   <a href="https://github.com/FreyaFrayer/PhD-SOP-Narrative/stargazers"><img src="https://img.shields.io/github/stars/FreyaFrayer/PhD-SOP-Narrative?style=flat-square&amp;logo=github" alt="GitHub stars"></a>
   <a href="https://github.com/FreyaFrayer/PhD-SOP-Narrative/forks"><img src="https://img.shields.io/github/forks/FreyaFrayer/PhD-SOP-Narrative?style=flat-square&amp;logo=github" alt="GitHub forks"></a>
   <a href="skills/phd-sop-narrative/SKILL.md"><img src="https://img.shields.io/badge/Agent_Skill-phd--sop--narrative-117D78?style=flat-square" alt="Agent Skill"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Personal%20Noncommercial-8C4A29?style=flat-square" alt="Personal Noncommercial License"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-17756F?style=flat-square" alt="CC BY-NC-ND 4.0"></a>
 </p>
 
 **A bilingual writing handbook and an installable AI skill for research PhD applicants.** Start with a line from your CV, explain how your interests developed, and draft a Statement of Purpose (SOP) that answers a specific program’s questions.
@@ -116,12 +116,18 @@ Open an [issue](https://github.com/FreyaFrayer/PhD-SOP-Narrative/issues) or see 
 
 ## Use and licensing
 
-The original materials carry a [Personal Noncommercial License](LICENSE). You may install, use and privately modify the skill for your own noncommercial purposes, including preparing your own application with a paid Claude or Codex account.
+© 2026 [FreyaFrayer](https://github.com/FreyaFrayer/PhD-SOP-Narrative) · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) (Attribution-NonCommercial-NoDerivatives 4.0 International)
 
-| Use | Permission |
+The license covers this project's original materials. You may install the skill in your own Claude or Codex account, adjust the prompts privately and write your own SOP. Using the skill does not require you to credit it in your statement.
+
+| Use | Terms |
 | --- | --- |
-| Republish a modification, translation or adaptation, even for free with credit | **Prohibited** |
-| Integrate the original or a modified version into another product, including free plugins and skill bundles | **Prohibited** |
-| Use it for commercial services such as paid consulting or essay editing, including behind the scenes | **Prohibited** |
+| Share the original skill or include it as a separate, unmodified work in a noncommercial collection | Permitted with appropriate credit. Retain copyright and license notices and link to the original work and license |
+| Publicly distribute a translation, rewrite or other adaptation | Outside this license, even when free and credited |
+| Sell the skill, use it for a paid essay service or otherwise use it commercially | Outside this license |
 
-You may share the [repository link](https://github.com/FreyaFrayer/PhD-SOP-Narrative). GitHub’s terms still govern viewing and forking. See the [source notice](NOTICE.md) for third-party terms.
+**Example credit for an unchanged copy**
+
+> [PhD SOP Narrative](https://github.com/FreyaFrayer/PhD-SOP-Narrative) © 2026 FreyaFrayer, licensed under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/).
+
+[Full license](LICENSE) · [Third-party materials and terms](NOTICE.md)

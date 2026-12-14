@@ -10,7 +10,7 @@
   <a href="https://github.com/FreyaFrayer/PhD-SOP-Narrative/stargazers"><img src="https://img.shields.io/github/stars/FreyaFrayer/PhD-SOP-Narrative?style=flat-square&amp;logo=github" alt="GitHub stars"></a>
   <a href="https://github.com/FreyaFrayer/PhD-SOP-Narrative/forks"><img src="https://img.shields.io/github/forks/FreyaFrayer/PhD-SOP-Narrative?style=flat-square&amp;logo=github" alt="GitHub forks"></a>
   <a href="skills/phd-sop-narrative/SKILL.md"><img src="https://img.shields.io/badge/Agent_Skill-phd--sop--narrative-117D78?style=flat-square" alt="Agent Skill"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Personal%20Noncommercial-8C4A29?style=flat-square" alt="Personal Noncommercial License"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-17756F?style=flat-square" alt="CC BY-NC-ND 4.0"></a>
 </p>
 
 **一份中英文写作手册，一个可以单独安装的 AI 技能。** 面向申请研究型博士的同学，从一条 CV 经历出发，梳理研究兴趣的来由，写出英文 Statement of Purpose（SOP），再按学校题目逐段审阅和定制。
@@ -115,12 +115,18 @@ $phd-sop-narrative 请读我的 CV 和项目笔记。先用中文给我一个研
 
 ## 使用与许可
 
-本项目的原创内容采用[个人非商业使用许可](LICENSE)。你可以免费安装、使用并私下修改本技能，也可以用自己的付费 Claude 或 Codex 账号准备申请文书。
+© 2026 [FreyaFrayer](https://github.com/FreyaFrayer/PhD-SOP-Narrative) · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hans)（署名—非商业性使用—禁止演绎）
 
-| 使用场景 | 许可 |
+本项目的原创内容可以用于个人申请。你可以用自己的 Claude 或 Codex 账号安装技能、私下调整提示词、撰写自己的 SOP。你的申请文书无需为使用本技能而署名。
+
+| 使用场景 | 许可条件 |
 | --- | --- |
-| 修改、翻译或改编后重新发布，即使免费并注明出处 | **禁止** |
-| 将原版或修改版整合到其他产品，包括免费插件和技能合集 | **禁止** |
-| 用于收费咨询、文书润色等商业服务，包括仅在后台使用 | **禁止** |
+| 原样分享技能，或将其作为独立作品收录在非商业工具包中 | 允许。请按协议署名，保留版权及许可声明，并提供原作和许可链接 |
+| 公开分发翻译、改写或其他改编版 | 本许可不允许，即使免费并署名 |
+| 将技能打包销售、用于收费文书服务或其他商业目的 | 本许可不允许 |
 
-欢迎分享[原仓库链接](https://github.com/FreyaFrayer/PhD-SOP-Narrative)。GitHub 服务条款允许的查看和 Fork 权利不受影响。第三方材料的许可见[来源说明](NOTICE.md)。
+**原样分享时的署名示例**
+
+> [PhD SOP Narrative](https://github.com/FreyaFrayer/PhD-SOP-Narrative) © 2026 FreyaFrayer，依 [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) 授权。
+
+[许可全文](LICENSE) · [中文法律文本](https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode.zh-hans) · [第三方资料及许可](NOTICE.md)
