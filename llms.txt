@@ -1,0 +1,24 @@
+# PhD SOP Narrative
+
+> A bilingual handbook and one Agent Skill for research PhD statements of purpose. The applicant supplies the evidence. Current program prompts take precedence over personal examples.
+
+## Entry points
+
+- [中文](README.md)
+- [English](README.en.md)
+- [Usage examples](skills/README.en.md)
+- [Skill instructions](skills/phd-sop-narrative/SKILL.md)
+- [Source credits and permissions](NOTICE.md)
+
+## Install
+
+Use $skill-installer to install https://github.com/FreyaFrayer/PhD-SOP-Narrative/tree/main/skills/phd-sop-narrative
+
+Invoke $phd-sop-narrative for an outline, drafting, a review or program tailoring. Discussion defaults to Chinese and essay prose to English. A review request alone leaves files unchanged.
+
+## Handbook
+
+- [Choosing evidence](handbook-en/01_Evidence/1.1_from-cv-to-sop.md)
+- [Building a research story](handbook-en/02_Narrative/2.1_research-story.md)
+- [Future research and fit](handbook-en/03_Fit/3.1_future-and-fit.md)
+- [Reviewing a draft](handbook-en/04_Review/4.1_final-review.md)

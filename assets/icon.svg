@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 248" width="320" height="248" role="img" aria-labelledby="title">
+  <title id="title">A singing bird with a pencil for a tail, perched on an open book</title>
+  <circle cx="157" cy="120" r="108" fill="#f8ebcc"/>
+  <g stroke="#11374a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Cloth binding and facing pages -->
+    <path d="M26 170Q84 157 160 192Q236 157 294 170L282 219Q213 207 172 231H148Q107 207 38 219Z" fill="#138e88"/>
+    <path d="M37 162Q91 150 160 186Q229 150 283 162L273 210Q213 199 160 225Q107 199 47 210Z" fill="#f0bf79"/>
+    <path d="M48 149Q100 141 160 182Q220 141 272 149L263 199Q206 192 160 222Q114 192 57 199Z" fill="#fffef5"/>
+    <path d="M160 182V219"/>
+    <path d="M72 169Q107 169 137 187M75 183Q99 183 125 194M248 169Q213 169 183 187M245 183Q221 183 195 194" stroke="#b6cdc5" stroke-width="3.5" fill="none"/>
+    <path d="M215 199L234 196V226L224 219L215 229Z" fill="#f2694f" stroke-width="4"/>
+    <!-- The bird's pencil -->
+    <g transform="translate(179 130) rotate(-33)">
+      <rect x="7" y="-11" height="22" width="111" rx="6" fill="#fa7558"/>
+      <path d="M9 -11H93V11H9L-16 0Z" fill="#ffbe44"/>
+      <path d="M9 -11L-16 0L9 11Z" fill="#fff6de"/>
+      <path d="M9 0H93" stroke-width="3"/>
+      <path d="M90 -11H102V11H90Z" fill="#c4e2d8" stroke-width="4"/>
+    </g>
+    <path d="M141 140L131 164L120 165M174 140L174 164L162 170" fill="none"/>
+    <path d="M114 70L84 63L94 76L86 83L114 85Z" fill="#ffb644" stroke-width="4"/>
+    <path d="M100 79C100 48 127 27 155 34C162 34 174 29 181 22Q184 35 174 43C192 40 201 36 205 33Q206 51 188 60C199 83 200 102 233 115Q197 162 144 151C107 144 92 117 100 79Z" fill="#1da8a2"/>
+    <path d="M104 76Q124 96 150 80C160 109 182 128 201 133Q168 156 134 145C106 137 95 112 104 76Z" fill="#fffef5" stroke="none"/>
+    <path d="M153 85C141 110 173 139 211 120C197 116 193 91 174 84Q163 79 153 85Z" fill="#176178"/>
+    <path d="M165 97Q171 108 183 112" stroke="#6edac4" stroke-width="4" fill="none"/>
+    <circle cx="129" cy="61" r="8" fill="#11374a"/>
+    <circle cx="126" cy="58" r="3" fill="white" stroke="none"/>
+    <ellipse cx="142" cy="76" rx="9" ry="5" fill="#ff9574" stroke="none"/>
+    <path d="M43 70V52M54 84V38M65 79V53M76 72V62" stroke="#ec6b4e" stroke-width="6"/>
+    <path d="M238 19Q238 35 253 35Q238 35 238 51Q238 35 223 35Q238 35 238 19Z" fill="#ffbf4c" stroke-width="3.5"/>
+  </g>
+</svg>
